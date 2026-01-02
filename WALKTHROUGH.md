@@ -29,6 +29,16 @@ sudo python3 luna.py --interface wlan0 --scan
 
 ### 1. Startup Banner
 ```
+             _..-''''''-.._
+           .'      🌙      '.
+          /    *        *    \
+         ;        *    *      ;
+         |     *        *     |
+         ;   *      *         ;
+          \      *     *     /
+           '.      *       .'
+             '-..______..-'
+
     ██╗     ██╗   ██╗███╗   ██╗ █████╗ 
     ██║     ██║   ██║████╗  ██║██╔══██╗
     ██║     ██║   ██║██╔██╗ ██║███████║
@@ -37,7 +47,7 @@ sudo python3 luna.py --interface wlan0 --scan
     ╚══════╝ ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═╝
     Automated WiFi Penetration Testing
 
-Created by J0J0M0J0
+made by J0J0M0J0
 One Command. Any WiFi. Automatic.
 ```
 

@@ -123,7 +123,24 @@ sudo python3 luna.py --interface wlan0 --target "WiFi Name"
 ## 📊 Demo
 
 ```
-🌙 LUNA - Automated WiFi Penetration Testing
+             _..-''''''-.._
+           .'      🌙      '.
+          /    *        *    \
+         ;        *    *      ;
+         |     *        *     |
+         ;   *      *         ;
+          \      *     *     /
+           '.      *       .'
+             '-..______..-'
+
+    ██╗     ██╗   ██╗███╗   ██╗ █████╗ 
+    ██║     ██║   ██║████╗  ██║██╔══██╗
+    ██║     ██║   ██║██╔██╗ ██║███████║
+    ██║     ██║   ██║██║╚██╗██║██╔══██║
+    ███████╗╚██████╔╝██║ ╚████║██║  ██║
+    ╚══════╝ ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═╝
+    Automated WiFi Penetration Testing
+
 made by J0J0M0J0
 
 Scanning for networks...
