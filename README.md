@@ -1,12 +1,232 @@
-# 🌙 LUNA - Automated WiFi Penetration Testing Tool
+<div align="center">
+
+```
+              #####                    ****                     #####   
+              #######                 ******                   ######             
+          ####   ##########           ******             ##########  ###          
+         #####           #######       ****        ########         #####        
+         #####                #####             #####               #####        
+           #####################  #   #####     # ######################         
+                              ###   #########   ###                            
+                       #######    ############      ######                       
+                     ##########   #############    #########                     
+                   ###########    #############    ###########                   
+                 ######       ##  ############# ##         ######                 
+               #####        #####  ###########  ####         #####               
+             ****#        *******#  #########   #******         #****             
+           ****         **+++***     ######      ***+++***        ****           
+         ***          *++++*+  ***  *+++++++*  *** ++++++**          ***         
+       **           *+++++    *+++  ++++++++   +++*    ++++++*          **       
+                  +++++       +=+    +=====+    +=+      +++++*                  
+                ++++         +=+     +=====+     +=+        ++++*                
+              ++==          +=+      +=====+      +=+          ==++              
+            ++=            ===       =----=        ===            ==+            
+                           ==        =----=         ==              =++         
+                          ==         =----=          ==                          
+                         ==          =-::-=           ==                         
+                         =            =::=             =                         
+                        =             =::=              =                        
+                       -              =..=               -                       
+                      :               :.:                 :                       
+                                      :::                                       
+                                      :::                                        
+                                      ---                                        
+                                      |||
+```
+
+# 🌙 LUNA
+### Automated WiFi Penetration Testing Tool
 
 **One Command. Any WiFi. Automatic.**
 
-made by J0J0M0J0
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![Platform](https://img.shields.io/badge/platform-linux-lightgrey.svg)](https://www.kali.org/)
+
+**made by J0J0M0J0**
 
 ---
 
-## ⚠️ LEGAL DISCLAIMER
+</div>
+
+## ⚡ Features
+
+<table>
+<tr>
+<td width="50%">
+
+### 🎯 Attack Methods
+- **WPS Pixie Dust** - Instant (seconds)
+- **PMKID Attack** - Fast (no clients needed)
+- **Handshake Capture** - Reliable (always works)
+- **Smart Fallback** - Auto-switches methods
+
+### 💻 Cracking Engines
+- **GPU Acceleration** - 450x faster (Hashcat)
+- **CPU Optimization** - Multi-core support
+- **Auto-Detection** - Best method selected
+- **Smart Wordlists** - SSID-based generation
+
+</td>
+<td width="50%">
+
+### 🥷 Stealth Features
+- **MAC Spoofing** - Complete anonymity
+- **Stealth Mode** - Undetectable attacks
+- **Aggressive Mode** - Maximum power
+- **Session Resume** - Never lose progress
+
+### 🔥 Advanced Tools
+- **Multi-Target** - Attack 10+ networks
+- **Mask Attack** - Custom patterns
+- **Custom Wordlists** - Rockyou.txt support
+- **JSON/CSV Export** - Professional reports
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🚀 Quick Start
+
+### Installation
+
+```bash
+# Clone repository
+git clone https://github.com/yousefbassem95-lang/luna.git
+cd luna
+
+# Install system dependencies (Kali Linux / Ubuntu)
+sudo apt update
+sudo apt install -y aircrack-ng hashcat hcxdumptool hcxtools reaver python3-pip
+
+# Install Python dependencies
+pip3 install -r requirements.txt
+```
+
+### Basic Usage
+
+```bash
+# Scan and select network
+sudo python3 luna.py --interface wlan0 --scan
+
+# Auto-attack strongest network
+sudo python3 luna.py --interface wlan0 --auto
+
+# Target specific network
+sudo python3 luna.py --interface wlan0 --target "WiFi Name"
+```
+
+---
+
+## 📊 Demo
+
+```
+🌙 LUNA - Automated WiFi Penetration Testing
+made by J0J0M0J0
+
+Scanning for networks...
+✓ Found 5 networks
+
+  #  SSID              BSSID              CH  PWR  ENC       CLIENTS
+  1  Home WiFi         AA:BB:CC:DD:EE:FF  6   -45  WPA2      3
+  2  Guest Network     11:22:33:44:55:66  11  -67  WPA2      0
+
+Select target: 1
+
+Selected Attack: WPS Pixie Dust
+Exploits weak WPS implementation. Instant cracking (seconds).
+
+✓ WPS detected
+✓ WPS PIN cracked
+✓ PASSWORD FOUND: HomeWifi2024!
+
+═══════════════════════════════════════
+           SUCCESS!           
+═══════════════════════════════════════
+
+  SSID: Home WiFi
+  Password: HomeWifi2024!
+  Method: WPS Pixie Dust
+  Time: 23 seconds
+
+  Saved to: logs/Home_WiFi_20240102.txt
+```
+
+---
+
+## 💪 Power Levels
+
+### Level 1 - Basic
+```bash
+sudo python3 luna.py -i wlan0 --scan
+```
+
+### Level 2 - Stealth 🥷
+```bash
+sudo python3 luna.py -i wlan0 --scan --stealth --spoof-mac
+```
+
+### Level 3 - Aggressive ⚡
+```bash
+sudo python3 luna.py -i wlan0 --auto --aggressive --spoof-mac
+```
+
+### Level 4 - Multi-Target 🎯
+```bash
+sudo python3 luna.py -i wlan0 --multi 5 --aggressive --spoof-mac
+```
+
+### Level 5 - MAXIMUM POWER 🔥
+```bash
+sudo python3 luna.py -i wlan0 --multi 10 --aggressive --spoof-mac \
+  --mask "?u?l?l?l?d?d?d?d" --wordlist /usr/share/wordlists/rockyou.txt
+```
+
+---
+
+## 🎭 Advanced Features
+
+### Multi-Target Attack
+Attack multiple networks automatically:
+```bash
+sudo python3 luna.py -i wlan0 --multi 5
+```
+
+### Mask Attack
+Generate custom wordlists from patterns:
+```bash
+sudo python3 luna.py -i wlan0 --mask "Wifi?d?d?d?d"
+# Generates: Wifi0000, Wifi0001, ..., Wifi9999
+```
+
+### Stealth Operations
+Maximum stealth for undetectable attacks:
+```bash
+sudo python3 luna.py -i wlan0 --scan --stealth --spoof-mac
+```
+
+### Session Resume
+Resume interrupted attacks:
+```bash
+sudo python3 luna.py --resume 20240102_143022
+```
+
+**See [ADVANCED_USAGE.md](ADVANCED_USAGE.md) for complete guide**
+
+---
+
+## 📚 Documentation
+
+- **[README.md](README.md)** - This file
+- **[WALKTHROUGH.md](WALKTHROUGH.md)** - Step-by-step usage guide
+- **[ADVANCED_USAGE.md](ADVANCED_USAGE.md)** - Advanced features and techniques
+- **[LICENSE](LICENSE)** - MIT License with legal disclaimer
+
+---
+
+## ⚠️ Legal Disclaimer
 
 **LUNA is for AUTHORIZED SECURITY TESTING ONLY.**
 
@@ -20,297 +240,53 @@ By using LUNA, you agree that:
 - You will use LUNA **ONLY** on networks you own or have permission to test
 - You accept **FULL RESPONSIBILITY** for your actions
 
----
-
-## Features
-
-- 🚀 **Fully Automated** - One command, zero manual intervention
-- 🧠 **Intelligent Attack Selection** - Chooses the fastest method automatically
-- ⚡ **GPU-Accelerated** - 450x faster with GPU (auto-detects)
-- 💻 **CPU-Optimized** - Works perfectly without GPU (multi-core support)
-- 📝 **Smart Wordlists** - Generates targeted wordlists based on SSID/BSSID
-- 🎯 **Multi-Vector** - 3 different attack methods with auto-fallback
-- 📊 **Real-Time Progress** - Live cracking progress with ETA
-- 💾 **Auto-Logging** - Saves all results automatically
+**The author is not responsible for any misuse of this software.**
 
 ---
 
-## Attack Methods
+## 🛠️ Requirements
 
-1. **WPS Pixie Dust** ⚡ - INSTANT (seconds) - Exploits weak WPS
-2. **PMKID Attack** 🚀 - FAST (minutes) - No clients needed
-3. **Handshake Capture** 🎯 - RELIABLE (minutes) - Always works
-
-**Smart Fallback**: If one method fails, LUNA automatically tries the next!
-
----
-
-## Installation
-
-### Prerequisites
-
-**Required Tools** (install on Kali Linux or similar):
-```bash
-sudo apt update
-sudo apt install -y aircrack-ng hashcat hcxdumptool hcxtools reaver python3-pip
-```
-
-### Install LUNA
-
-```bash
-git clone https://github.com/yousefbassem95-lang/luna.git
-cd luna
-pip3 install -r requirements.txt
-```
-
----
-
-## Usage
-
-### Basic Usage
-
-```bash
-# Scan and select interactively
-sudo python3 luna.py --interface wlan0 --scan
-
-# Auto-select strongest network
-sudo python3 luna.py --interface wlan0 --auto
-
-# Target specific network
-sudo python3 luna.py --interface wlan0 --target "WiFi Name"
-```
-
-### Command-Line Options
-
-```
---interface, -i    Wireless interface (e.g., wlan0)
---target, -t       Target SSID
---auto             Auto-select strongest network
---scan             Scan and select interactively
---no-warning       Skip legal warning (use with caution)
-```
-
----
-
-## How It Works
-
-1. **Scan** - Detects all WiFi networks in range
-2. **Analyze** - Identifies encryption type and connected clients
-3. **Attack** - Intelligently selects fastest attack method:
-   - Tries WPS Pixie Dust first (instant if vulnerable)
-   - Falls back to PMKID (fast, no clients needed)
-   - Falls back to Handshake Capture (reliable)
-4. **Crack** - Generates smart wordlist and cracks with GPU/CPU
-5. **Report** - Displays password and saves to file
-
----
-
-## Example Output
-
-```
-🌙 LUNA - Automated WiFi Penetration Testing
-made by J0J0M0J0
-
-Scanning for networks...
-Found 5 networks
-
-Select target: 1
-
-Target: Home WiFi (WPA2)
-Selected Attack: WPS Pixie Dust
-
-✓ WPS detected
-✓ WPS PIN cracked
-✓ PASSWORD FOUND: HomeWifi2024!
-
-Time: 23 seconds
-Saved to: logs/Home_WiFi_20240102.txt
-```
-
----
-
-## CPU vs GPU Performance
-
-**CPU Mode** (no GPU):
-- Speed: ~1,000 passwords/second
-- Uses all CPU cores
-- Works on any system
-- Good for small wordlists
-
-**GPU Mode** (with NVIDIA/AMD):
-- Speed: ~450,000 passwords/second
-- 450x faster than CPU
-- Auto-detected
-- Best for large wordlists
-
-**LUNA automatically uses the best available method!**
-
----
-
-## Requirements
-
-- **OS**: Kali Linux / Parrot OS / Ubuntu (with wireless tools)
+- **OS**: Kali Linux / Parrot OS / Ubuntu
 - **Python**: 3.8+
 - **Wireless Adapter**: Must support monitor mode
 - **GPU** (optional): NVIDIA/AMD for faster cracking
 
----
-
-## Project Status
-
-✅ **Phase 1**: Core Framework - Complete
-✅ **Phase 2**: Attack Implementation - Complete  
-✅ **Phase 3**: Strengthening - Complete
-
-**LUNA is production-ready!**
+### Recommended Adapters
+- Alfa AWUS036ACH
+- TP-Link TL-WN722N v1
+- Panda PAU09
 
 ---
 
-## Ethical Use
+## 🤝 Contributing
 
-LUNA is designed for:
-- ✅ Authorized penetration testing
-- ✅ Security research
-- ✅ Educational purposes
-- ✅ Testing your own networks
-
-**Never use LUNA for:**
-- ❌ Unauthorized network access
-- ❌ Illegal activities
-- ❌ Malicious purposes
+Contributions are welcome! Please:
+1. Fork the repository
+2. Create a feature branch
+3. Submit a pull request
 
 ---
 
-## License
+## 📝 License
 
-MIT License - For Educational and Authorized Security Testing Only
+MIT License - See [LICENSE](LICENSE) for details
+
+**For Educational and Authorized Security Testing Only**
 
 ---
 
-## Creator
+## 🌟 Star History
+
+If you find LUNA useful, please ⭐ star this repository!
+
+---
+
+<div align="center">
 
 **made by J0J0M0J0**
 
-Cybersecurity researcher and red team specialist.
+*Cybersecurity Researcher & Red Team Specialist*
 
----
+[Report Bug](https://github.com/yousefbassem95-lang/luna/issues) · [Request Feature](https://github.com/yousefbassem95-lang/luna/issues)
 
-**⭐ Star this repo if you find it useful!**
-
----
-
-## 🥷 Dark Mode Features
-
-**For Advanced Penetration Testing**
-
-### Stealth Mode
-```bash
-sudo python3 luna.py --interface wlan0 --scan --stealth
-```
-- Slower deauth packets (less suspicious)
-- Randomized timing between attacks
-- Minimal packet injection
-- Harder to detect by IDS/IPS
-
-### Aggressive Mode
-```bash
-sudo python3 luna.py --interface wlan0 --scan --aggressive
-```
-- 50 deauth packets (vs 10 normal)
-- Faster handshake capture
-- More likely to succeed
-- Higher detection risk
-
-### MAC Spoofing
-```bash
-sudo python3 luna.py --interface wlan0 --scan --spoof-mac
-```
-- Randomizes MAC address before attack
-- Avoids blacklisting
-- Restores original MAC on exit
-- Anonymous operation
-
-### Combined Dark Mode
-```bash
-sudo python3 luna.py --interface wlan0 --auto --spoof-mac --aggressive
-```
-- Maximum power + anonymity
-- Fastest cracking
-- MAC randomization
-- For serious testing only
-
----
-
-## ⚠️ Dark Mode Warning
-
-**Use dark mode features ONLY on authorized networks!**
-
-These features are designed for professional penetration testing and may:
-- Trigger intrusion detection systems
-- Be logged by network administrators
-- Violate terms of service
-- Be illegal without authorization
-
-**You have been warned.**
-
-
----
-
-## 🔥 Advanced Features
-
-### Multi-Target Attack
-```bash
-sudo python3 luna.py -i wlan0 --multi 5
-```
-Attack top 5 networks automatically
-
-### Mask Attack
-```bash
-sudo python3 luna.py -i wlan0 --mask "Wifi?d?d?d?d"
-```
-Generate passwords from pattern (Wifi0000-Wifi9999)
-
-### Custom Wordlist
-```bash
-sudo python3 luna.py -i wlan0 --wordlist /path/to/custom.txt
-```
-Use your own wordlist
-
-### Session Resume
-```bash
-sudo python3 luna.py --resume 20240102_143022
-```
-Resume interrupted attacks
-
-**See [ADVANCED_USAGE.md](ADVANCED_USAGE.md) for complete guide**
-
----
-
-## 💪 Power Levels
-
-**Level 1 - Basic**:
-```bash
-sudo python3 luna.py -i wlan0 --scan
-```
-
-**Level 2 - Stealth**:
-```bash
-sudo python3 luna.py -i wlan0 --scan --stealth --spoof-mac
-```
-
-**Level 3 - Aggressive**:
-```bash
-sudo python3 luna.py -i wlan0 --auto --aggressive --spoof-mac
-```
-
-**Level 4 - Multi-Target**:
-```bash
-sudo python3 luna.py -i wlan0 --multi 5 --aggressive --spoof-mac
-```
-
-**Level 5 - MAXIMUM POWER** 🔥:
-```bash
-sudo python3 luna.py -i wlan0 --multi 10 --aggressive --spoof-mac \
-  --mask "?u?l?l?l?d?d?d?d" --wordlist /usr/share/wordlists/rockyou.txt
-```
-
+</div>
