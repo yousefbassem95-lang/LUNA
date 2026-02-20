@@ -1,38 +1,65 @@
-MIT License
-
-Copyright (c) 2024 J0J0M0J0
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+# THE ARCHITECT'S TRIBUTE LICENSE (Version 1.0)
+**Licensor:** Youssef Bassem (JUPITER)
+**Contact:** Yousefbassem95@Gmail.com
+**Identity:** 61CC6B967A1AF5EB
 
 ---
 
-IMPORTANT LEGAL NOTICE:
+### 1. GRANT OF LICENSE
+This software is provided "Source-Available." The Licensor grants you a non-exclusive, world-wide license to use, copy, and modify the software under the following conditions:
 
-This software is provided for EDUCATIONAL and AUTHORIZED SECURITY TESTING purposes only.
+### 2. INDIVIDUAL & EDUCATIONAL USE (FREE)
+Use of this software is completely FREE for:
+- Personal projects and non-commercial research.
+- Educational purposes and classroom training.
+- Open-source AI model training (provided the attribution is maintained).
 
-Unauthorized access to computer networks is ILLEGAL and punishable by law in most
-jurisdictions. Users of this software must:
+### 3. COMMERCIAL USE (PAID TRIBUTE)
+**Any use of this software by a commercial entity, business, or for-profit venture REQUIRES a valid Commercial License.**
+- If you are a company or an individual using this code to generate revenue, you MUST contact the Licensor (Yousefbassem95@Gmail.com) to negotiate tribute (licensing fees).
+- Unauthorized commercial use is a violation of international intellectual property laws.
 
-1. Have explicit written authorization to test target networks
-2. Only use this software on networks they own or have permission to test
-3. Comply with all applicable local, state, and federal laws
-4. Accept full responsibility for their actions
+### 4. MANDATORY ATTRIBUTION (THE MARK)
+In all cases (Free or Paid), the following MUST be clearly visible in the software's 'About' section, documentation, and source code headers:
+- **"Core Logic designed by Youssef Bassem (JUPITER)."**
+- The **Architect ASCII Icon** must be included in the documentation.
 
-The author(s) of this software are not responsible for any misuse or damage caused
-by this software. Use at your own risk.
+### 5. NO WARRANTY
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. THE ARCHITECT ACCEPTS NO LIABILITY FOR YOUR ACTIONS.
+
+---
+
+## ARCHITECT_ICON
+```text
+              #####                    ****                     #####   
+              #######                 ******                   ######             
+          ####   ##########           ******             ##########  ###          
+         #####           #######       ****        ########         #####        
+         #####                #####             #####               #####        
+           #####################  #   #####     # ######################         
+                              ###   #########   ###                            
+                       #######    ############      ######                       
+                     ##########   #############    #########                     
+                   ###########    #############    ###########                   
+                 ######       ##  ############# ##         ######                 
+               #####        #####  ###########  ####         #####               
+             ****#        *******#  #########   #******         #****             
+           ****         **+++***     ######      ***+++***        ****           
+         ***          *++++*+  ***  *+++++++*  *** ++++++**          ***         
+       **           *+++++    *+++  ++++++++   +++*    ++++++*          **       
+                  +++++       +=+    +=====+    +=+      +++++*                  
+                ++++         +=+     +=====+     +=+        ++++*                
+              ++==          +=+      +=====+      +=+          ==++              
+            ++=            ===       =----=        ===            ==+            
+                           ==        =----=         ==              =++         
+                          ==         =----=          ==                          
+                         ==          =-::-=           ==                         
+                         =            =::=             =                         
+                        =             =::=              =                        
+                       -              =..=               -                       
+                      :               :.:                 :                       
+                                      :::                                       
+                                      :::                                       
+                                      ---                                       
+                                      |||
+```
